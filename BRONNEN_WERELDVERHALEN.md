@@ -23,3 +23,12 @@
 - De kaartpin Hongarije is een aanduiding van het herkomstland, géén bewering dat alle mannen uit Boedapest kwamen.
 - Illustratie assets/hongaren-1956.svg is speciaal getekend, geen historische foto. Beelden van Erfgoed Brabant/Vlisco/familiecollecties niet gekopieerd vanwege rechten.
 - Publicatie: wereldverhaal-hongaren-1956.html; startpagina en wereldkaart verwijzen naar dit artikel.
+
+## Wereldverhaal december 2026 — Maxi-Cosi (gepubliceerd 13 december 2026)
+- Artikel: https://helmond850.nl/wereldverhaal-maxi-cosi-1984.html
+- Historische achtergrond: https://www.inbrabant.nl/bibliotheek/maxi-cosi — Maxi Miliaan (1968), inspiratie VS (1977), ontwikkeling, introductie (1984), Europa en sociale werkvoorziening.
+- Product- en veiligheidshistorie: https://www.maxi-cosi.nl/c/de-veiligste-autostoeltjestechnologieen-van-maxi-cosi
+- Overname in 1994: https://www.dorel.com/pages/corporate-history
+- Eigen illustratie assets/maxi-cosi-1984.svg toont generiek autostoeltje; geen kopie van een historisch model en geen officieel merkbeeld.
+- Kaartpins Verenigde Staten en Canada zijn symbolische verwijzingen naar inspiratie en overname, geen fabriekslocaties.
+- Het novemberverhaal over Hongaarse vluchtelingen blijft toegankelijk.

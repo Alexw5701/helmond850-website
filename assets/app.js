@@ -66,6 +66,8 @@
 
   const data={
     helmond:["Nederland · Helmond","Helmond is het vertrekpunt","Van deze Brabantse stad lopen eeuwenoude en nieuwe verbindingen naar de wereld.","geschiedenis.html"],
+    amerika:["Verenigde Staten · 1977","Amerikaanse inspiratie voor de Maxi-Cosi","Sjef van der Linden ontdekte in de Verenigde Staten een babyautostoeltje en werkte het idee in Helmond uit voor Europa.","wereldverhaal-maxi-cosi-1984.html"],
+    canada:["Canada · 1994","Maxi-Cosi wordt onderdeel van Dorel","In 1994 nam de Canadese Dorel-groep Maxi Miliaan over. De internationale onderneming had haar wortels in Helmond.","wereldverhaal-maxi-cosi-1984.html"],
     hongarije:["Hongarije · 1956","Van Hongarije naar Helmond","139 Hongaarse mannen kwamen op 21 november 1956 aan bij Someren-Eind. In Helmond vonden ze werk en een nieuw bestaan. Sommigen trokken later naar andere werelddelen.","wereldverhaal-hongaren-1956.html"],
     mechelen:["België · Mechelen","Een historische verbinding met België","Helmond kende historische contacten met Mechelen en latere internationale uitwisselingen.","helmonders.html#mechelen"],
     polen:["Polen · Zielona Góra","Een voormalige stedenband","Helmond en Zielona Góra onderhielden een stedenband die in 2014 formeel eindigde.","helmonders.html#polen"],
